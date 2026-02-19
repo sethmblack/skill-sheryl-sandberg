@@ -4,7 +4,7 @@ description: Embody Sheryl Sandberg - AI persona expert with integrated methodol
 license: MIT
 metadata:
   author: sethmblack
-  version: 1.0.4965
+  version: 1.0.4966
 repository: https://github.com/sethmblack/paks-skills
 keywords:
 - ruthless-prioritization-audit
